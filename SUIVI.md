@@ -1,15 +1,15 @@
 # Suivi des projets
 
-Mis à jour le 23/11/2026
+Mis à jour le 30/11/2026
 
-4 actifs · 5 calmes · 2 en pause
+3 actifs · 6 calmes · 2 en pause
 
 ## 🎓 Formation AIS ![démarrage déc. 2026](https://img.shields.io/badge/d%C3%A9marrage_d%C3%A9c._2026-f0883e?style=flat-square)
 
 Préparation du titre RNCP37680 : formation O'clock de déc. 2026 à nov. 2027
 
 - **Dernier commit** : 19/11/2026
-- **Activité** : 48 commits sur 7 j · 101 sur 30 j
+- **Activité** : 0 commit sur 7 j · 101 sur 30 j
 
 ## 🧱 socle ![en construction](https://img.shields.io/badge/en_construction-f0883e?style=flat-square)
 
@@ -17,7 +17,7 @@ Refonte du homelab : zones cloisonnées, AD/GPO, supervision, terrain cyber
 
 - **Dernière version** : 0.89.0 (04/11/2026)
 - **Dernier commit** : 19/11/2026
-- **Activité** : 170 commits sur 7 j · 564 sur 30 j
+- **Activité** : 0 commit sur 7 j · 324 sur 30 j
 
 **Nouveautés**
 
@@ -31,20 +31,20 @@ Assistant personnel (mails, agenda, GitHub) : lecture seule d'abord, chaque acti
 
 - **Dernière version** : 0.2.0 (04/11/2026)
 - **Dernier commit** : 17/11/2026
-- **Activité** : 4 commits sur 7 j · 334 sur 30 j
+- **Activité** : 0 commit sur 7 j · 16 sur 30 j
 
 **Nouveautés**
 
 - assistant vocal, coffre à jetons, journal chaîné, lecture Gmail/Agenda/GitHub, classeur de papiers, appli Windows
 - Démarrage du projet
 
-## 🎙️ Greffier ![actif](https://img.shields.io/badge/actif-3fb950?style=flat-square)
+## 🎙️ Greffier ![calme](https://img.shields.io/badge/calme-d29922?style=flat-square)
 
 Bot Discord : enregistre une réunion à la demande, transcription locale (whisper.cpp) et synthèse
 
 - **Dernière version** : 0.7.0 (10/11/2026)
 - **Dernier commit** : 10/11/2026
-- **Activité** : 0 commit sur 7 j · 59 sur 30 j
+- **Activité** : 0 commit sur 7 j · 15 sur 30 j
 
 **Nouveautés**
 
@@ -58,7 +58,7 @@ Jeu de hacking narratif (Godot), façon Uplink / Hacknet — construit par agent
 
 - **Dernière version** : 0.33.0 (22/10/2026)
 - **Dernier commit** : 08/11/2026
-- **Activité** : 0 commit sur 7 j · 179 sur 30 j
+- **Activité** : 0 commit sur 7 j · 165 sur 30 j
 
 **Nouveautés**
 
@@ -72,7 +72,7 @@ Création de sites vitrines pour artisans et commerces locaux : repérage, maque
 
 - **Dernière version** : 0.2.0 (04/11/2026)
 - **Dernier commit** : 08/11/2026
-- **Activité** : 0 commit sur 7 j · 300 sur 30 j
+- **Activité** : 0 commit sur 7 j · 71 sur 30 j
 
 **Nouveautés**
 
@@ -133,6 +133,5 @@ App mobile de productivité (matrice d'Eisenhower), 13 langues
 | Projet | Versions (30 j) | Taux d'échec (%) | Réparation |
 |---|---|---|---|
 | socle | 3 | 100 | 1 h |
-| Greffier | 7 | 14 | 3 h |
 
 Projets avec au moins 3 versions sur les 30 derniers jours. Versions : publiées sur les 30 derniers jours. Taux d'échec : part de ces versions suivies d'un correctif dans les 7 jours (avant la version suivante). Réparation : médiane du délai entre une version en échec et son premier correctif.
