@@ -1,23 +1,16 @@
 # Suivi des projets
 
-Mis à jour le 30/11/2026
+Mis à jour le 07/12/2026
 
-3 actifs · 6 calmes · 2 en pause
-
-## 🎓 Formation AIS ![démarrage déc. 2026](https://img.shields.io/badge/d%C3%A9marrage_d%C3%A9c._2026-f0883e?style=flat-square)
-
-Préparation du titre RNCP37680 : formation O'clock de déc. 2026 à nov. 2027
-
-- **Dernier commit** : 19/11/2026
-- **Activité** : 0 commit sur 7 j · 101 sur 30 j
+1 actif · 8 calmes · 2 en pause
 
 ## 🧱 socle ![en construction](https://img.shields.io/badge/en_construction-f0883e?style=flat-square)
 
 Refonte du homelab : zones cloisonnées, AD/GPO, supervision, terrain cyber
 
 - **Dernière version** : 0.89.0 (04/11/2026)
-- **Dernier commit** : 19/11/2026
-- **Activité** : 0 commit sur 7 j · 324 sur 30 j
+- **Dernier commit** : 06/12/2026
+- **Activité** : 11 commits sur 7 j · 188 sur 30 j
 
 **Nouveautés**
 
@@ -25,13 +18,20 @@ Refonte du homelab : zones cloisonnées, AD/GPO, supervision, terrain cyber
 - brique 10c, durcissement de la prod et retour arrière automatique
 - brique 7, serveur de sauvegarde, copies chiffrées et hors-site
 
-## 🤖 jarvis ![actif](https://img.shields.io/badge/actif-3fb950?style=flat-square)
+## 🎓 Formation AIS ![démarrage déc. 2026](https://img.shields.io/badge/d%C3%A9marrage_d%C3%A9c._2026-f0883e?style=flat-square)
+
+Préparation du titre RNCP37680 : formation O'clock de déc. 2026 à nov. 2027
+
+- **Dernier commit** : 19/11/2026
+- **Activité** : 0 commit sur 7 j · 51 sur 30 j
+
+## 🤖 jarvis ![calme](https://img.shields.io/badge/calme-d29922?style=flat-square)
 
 Assistant personnel (mails, agenda, GitHub) : lecture seule d'abord, chaque action validée par écrit
 
 - **Dernière version** : 0.2.0 (04/11/2026)
 - **Dernier commit** : 17/11/2026
-- **Activité** : 0 commit sur 7 j · 16 sur 30 j
+- **Activité** : 0 commit sur 7 j · 13 sur 30 j
 
 **Nouveautés**
 
@@ -44,7 +44,7 @@ Bot Discord : enregistre une réunion à la demande, transcription locale (whisp
 
 - **Dernière version** : 0.7.0 (10/11/2026)
 - **Dernier commit** : 10/11/2026
-- **Activité** : 0 commit sur 7 j · 15 sur 30 j
+- **Activité** : 0 commit sur 7 j · 11 sur 30 j
 
 **Nouveautés**
 
@@ -58,7 +58,7 @@ Jeu de hacking narratif (Godot), façon Uplink / Hacknet — construit par agent
 
 - **Dernière version** : 0.33.0 (22/10/2026)
 - **Dernier commit** : 08/11/2026
-- **Activité** : 0 commit sur 7 j · 165 sur 30 j
+- **Activité** : 0 commit sur 7 j · 2 sur 30 j
 
 **Nouveautés**
 
@@ -72,7 +72,7 @@ Création de sites vitrines pour artisans et commerces locaux : repérage, maque
 
 - **Dernière version** : 0.2.0 (04/11/2026)
 - **Dernier commit** : 08/11/2026
-- **Activité** : 0 commit sur 7 j · 71 sur 30 j
+- **Activité** : 0 commit sur 7 j · 2 sur 30 j
 
 **Nouveautés**
 
@@ -84,7 +84,7 @@ Création de sites vitrines pour artisans et commerces locaux : repérage, maque
 Apprentissage des langues piloté par LLM, pédagogie adaptative
 
 - **Dernier commit** : 04/11/2026
-- **Activité** : 0 commit sur 7 j · 3 sur 30 j
+- **Activité** : 0 commit sur 7 j · 0 sur 30 j
 
 ## 🎯 Tarkov Overlay ![calme](https://img.shields.io/badge/calme-d29922?style=flat-square)
 
@@ -92,7 +92,7 @@ Overlay PVE pour Escape from Tarkov : quêtes, planque, prix
 
 - **Dernière version** : 0.13.0 (05/10/2026)
 - **Dernier commit** : 04/11/2026
-- **Activité** : 0 commit sur 7 j · 1 sur 30 j
+- **Activité** : 0 commit sur 7 j · 0 sur 30 j
 
 **Nouveautés**
 
@@ -127,11 +127,3 @@ App mobile de productivité (matrice d'Eisenhower), 13 langues
 
 - **Dernier commit** : 01/07/2026
 - **Activité** : 0 commit sur 7 j · 0 sur 30 j
-
-## Mesures
-
-| Projet | Versions (30 j) | Taux d'échec (%) | Réparation |
-|---|---|---|---|
-| socle | 3 | 100 | 1 h |
-
-Projets avec au moins 3 versions sur les 30 derniers jours. Versions : publiées sur les 30 derniers jours. Taux d'échec : part de ces versions suivies d'un correctif dans les 7 jours (avant la version suivante). Réparation : médiane du délai entre une version en échec et son premier correctif.
