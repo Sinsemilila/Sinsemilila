@@ -1,16 +1,16 @@
 # Suivi des projets
 
-Mis à jour le 07/12/2026
+Mis à jour le 26/12/2026
 
-1 actif · 8 calmes · 2 en pause
+0 actif · 8 calmes · 3 en pause
 
 ## 🧱 socle ![en construction](https://img.shields.io/badge/en_construction-f0883e?style=flat-square)
 
 Refonte du homelab : zones cloisonnées, AD/GPO, supervision, terrain cyber
 
 - **Dernière version** : 0.89.0 (04/11/2026)
-- **Dernier commit** : 06/12/2026
-- **Activité** : 11 commits sur 7 j · 188 sur 30 j
+- **Dernier commit** : 10/12/2026
+- **Activité** : 0 commit sur 7 j · 33 sur 30 j
 
 **Nouveautés**
 
@@ -23,7 +23,7 @@ Refonte du homelab : zones cloisonnées, AD/GPO, supervision, terrain cyber
 Préparation du titre RNCP37680 : formation O'clock de déc. 2026 à nov. 2027
 
 - **Dernier commit** : 19/11/2026
-- **Activité** : 0 commit sur 7 j · 51 sur 30 j
+- **Activité** : 0 commit sur 7 j · 0 sur 30 j
 
 ## 🤖 jarvis ![calme](https://img.shields.io/badge/calme-d29922?style=flat-square)
 
@@ -31,7 +31,7 @@ Assistant personnel (mails, agenda, GitHub) : lecture seule d'abord, chaque acti
 
 - **Dernière version** : 0.2.0 (04/11/2026)
 - **Dernier commit** : 17/11/2026
-- **Activité** : 0 commit sur 7 j · 13 sur 30 j
+- **Activité** : 0 commit sur 7 j · 0 sur 30 j
 
 **Nouveautés**
 
@@ -44,7 +44,7 @@ Bot Discord : enregistre une réunion à la demande, transcription locale (whisp
 
 - **Dernière version** : 0.7.0 (10/11/2026)
 - **Dernier commit** : 10/11/2026
-- **Activité** : 0 commit sur 7 j · 11 sur 30 j
+- **Activité** : 0 commit sur 7 j · 0 sur 30 j
 
 **Nouveautés**
 
@@ -58,7 +58,7 @@ Jeu de hacking narratif (Godot), façon Uplink / Hacknet — construit par agent
 
 - **Dernière version** : 0.33.0 (22/10/2026)
 - **Dernier commit** : 08/11/2026
-- **Activité** : 0 commit sur 7 j · 2 sur 30 j
+- **Activité** : 0 commit sur 7 j · 0 sur 30 j
 
 **Nouveautés**
 
@@ -72,7 +72,7 @@ Création de sites vitrines pour artisans et commerces locaux : repérage, maque
 
 - **Dernière version** : 0.2.0 (04/11/2026)
 - **Dernier commit** : 08/11/2026
-- **Activité** : 0 commit sur 7 j · 2 sur 30 j
+- **Activité** : 0 commit sur 7 j · 0 sur 30 j
 
 **Nouveautés**
 
