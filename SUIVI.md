@@ -1,42 +1,49 @@
 # Suivi des projets
 
-Mis à jour le 26/12/2026
+Mis à jour le 28/12/2026
 
-0 actif · 8 calmes · 3 en pause
+4 actifs · 4 calmes · 3 en pause
+
+## 🎓 Formation AIS ![démarrage déc. 2026](https://img.shields.io/badge/d%C3%A9marrage_d%C3%A9c._2026-f0883e?style=flat-square)
+
+Préparation du titre RNCP37680 : formation O'clock de déc. 2026 à nov. 2027
+
+- **Dernier commit** : 28/12/2026
+- **Activité** : 3 commits sur 7 j · 3 sur 30 j
+
+## 🤖 jarvis ![actif](https://img.shields.io/badge/actif-3fb950?style=flat-square)
+
+Assistant personnel (mails, agenda, GitHub) : lecture seule d'abord, chaque action validée par écrit
+
+- **Dernière version** : 0.2.0 (04/11/2026)
+- **Dernier commit** : 28/12/2026
+- **Activité** : 124 commits sur 7 j · 124 sur 30 j
+
+**Nouveautés**
+
+- assistant vocal, coffre à jetons, journal chaîné, lecture Gmail/Agenda/GitHub, classeur de papiers, appli Windows
+- Démarrage du projet
+
+## 🗣️ AcademIA ![actif](https://img.shields.io/badge/actif-3fb950?style=flat-square)
+
+Apprentissage des langues piloté par LLM, pédagogie adaptative
+
+- **Dernier commit** : 27/12/2026
+- **Activité** : 1 commit sur 7 j · 1 sur 30 j
 
 ## 🧱 socle ![en construction](https://img.shields.io/badge/en_construction-f0883e?style=flat-square)
 
 Refonte du homelab : zones cloisonnées, AD/GPO, supervision, terrain cyber
 
 - **Dernière version** : 0.89.0 (04/11/2026)
-- **Dernier commit** : 10/12/2026
-- **Activité** : 0 commit sur 7 j · 33 sur 30 j
+- **Dernier commit** : 27/12/2026
+- **Activité** : 3 commits sur 7 j · 36 sur 30 j
 
 **Nouveautés**
 
 - brique 15, squelette de la recette complète du lab
 - brique 10c, durcissement de la prod et retour arrière automatique
 - brique 7, serveur de sauvegarde, copies chiffrées et hors-site
-
-## 🎓 Formation AIS ![démarrage déc. 2026](https://img.shields.io/badge/d%C3%A9marrage_d%C3%A9c._2026-f0883e?style=flat-square)
-
-Préparation du titre RNCP37680 : formation O'clock de déc. 2026 à nov. 2027
-
-- **Dernier commit** : 19/11/2026
-- **Activité** : 0 commit sur 7 j · 0 sur 30 j
-
-## 🤖 jarvis ![calme](https://img.shields.io/badge/calme-d29922?style=flat-square)
-
-Assistant personnel (mails, agenda, GitHub) : lecture seule d'abord, chaque action validée par écrit
-
-- **Dernière version** : 0.2.0 (04/11/2026)
-- **Dernier commit** : 17/11/2026
-- **Activité** : 0 commit sur 7 j · 0 sur 30 j
-
-**Nouveautés**
-
-- assistant vocal, coffre à jetons, journal chaîné, lecture Gmail/Agenda/GitHub, classeur de papiers, appli Windows
-- Démarrage du projet
 
 ## 🎙️ Greffier ![calme](https://img.shields.io/badge/calme-d29922?style=flat-square)
 
@@ -78,13 +85,6 @@ Création de sites vitrines pour artisans et commerces locaux : repérage, maque
 
 - Générateur de sites vitrines par métier, prospection et catalogue hors ligne
 - Démarrage du projet
-
-## 🗣️ AcademIA ![calme](https://img.shields.io/badge/calme-d29922?style=flat-square)
-
-Apprentissage des langues piloté par LLM, pédagogie adaptative
-
-- **Dernier commit** : 04/11/2026
-- **Activité** : 0 commit sur 7 j · 0 sur 30 j
 
 ## 🎯 Tarkov Overlay ![calme](https://img.shields.io/badge/calme-d29922?style=flat-square)
 
